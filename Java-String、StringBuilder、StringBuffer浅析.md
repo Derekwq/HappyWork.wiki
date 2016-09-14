@@ -12,6 +12,8 @@ String str4 = new String(str1);
 这里str1、str2是同一个对象，所以str1==str2的结果为true;  
 str1、str3、str4是不同的对象，但是他们指向String Pool中同一个字符串（一时之间也没有找到，通过怎样的标识来确定str1、str3、str4指向的是String Pool中的同一字符串，以后知道了，再来补充。ps：我看到网上有人说，通过hashCode()方法确定它们只想的是同一个对象，看了下String.hashCode()的源码，对这种说法持怀疑态度。） 
 
+str1在String Pool中，str2、str4在Java Heap中。
+
 注：  
 1. Java运行时会维护一个String Pool, JavaDoc翻译为“字符串缓冲区”, String Pool用来存放运行中产生的各种字符串，并且Pool中的字符串内容不重复。创建的String对象放在Java堆中，对象指向String Pool中的某个字符串。  
 2. Java对象的创建：
