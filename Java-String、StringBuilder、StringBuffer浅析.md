@@ -5,9 +5,13 @@
 String是只读字符串，String引用的字符串内容是不可更改的。当我们通过不同的方式创建一个String对象，这个对象就唯一确定了。
 
 String str1 = "hello";
+
 String str2 = "hello";
+
 String str3 = new String("hello");
+
 String str4 = new String(str1);
+
 
 这里str1、str2是同一个对象，所以str1==str2的结果为true;  
 str1、str3、str4是不同的对象，但是他们指向String Pool中同一个字符串（一时之间也没有找到，通过怎样的标识来确定str1、str3、str4指向的是String Pool中的同一字符串，以后知道了，再来补充。ps：我看到网上有人说，通过hashCode()方法确定它们只想的是同一个对象，看了下String.hashCode()的源码，对这种说法持怀疑态度。） 
