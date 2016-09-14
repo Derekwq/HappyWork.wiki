@@ -639,7 +639,7 @@ StringBuilder：
     .......
 ```
 
-**总而言之，StringBuilder和StringBuffer的区别就是，StringBuilder是线程不安全的，StringBuffer是线程安全的。而，具体的实现就是，StringBuilder所有的method都没有synchronize修饰。虽然这样做，线程不安全，但是它的效率比StringBuffer高。在单线程的场景下，果断使用StringBuilder。**
+**总而言之，StringBuilder和StringBuffer的区别就是，StringBuilder是线程不安全的，StringBuffer是线程安全的。而，具体的实现就是，StringBuffer所有的method都没有synchronize修饰。虽然这样做，线程不安全，但是它的效率比StringBuilder高。在单线程的场景下，果断使用StringBuilder。**
 
 *注：让我想起了 HashMap 和 HashTable ，这两者也是一个线程安全，一个线程不安全。（待会儿去看看源码。看看这两者是如何实现的。）*
 
